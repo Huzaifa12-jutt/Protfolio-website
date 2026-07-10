@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Huzaifa | AI Engineer & App Developer</title>
+<meta name="description" content="Muhammad Huzaifa — CTO at HiTech Technologies, Data Engineer at Sloniq. AI Engineering, LLM, RAG, Flutter App Development portfolio.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <div class="loader-mark">
+    <span>H</span>
+  </div>
+</div>
+
+<!-- Custom cursor glow (desktop only, decorative) -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Navbar -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="brand">Huzaifa<span class="dot">.</span>dev</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#ai" class="nav-link">AI Work</a>
+      <a href="#apps" class="nav-link">Apps</a>
+      <a href="#journey" class="nav-link">Journey</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob-a"></div>
+      <div class="blob blob-b"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-inner section-inner">
+      <div class="hero-text">
+        <div class="eyebrow reveal-up"><span class="pulse-dot"></span> Available for AI &amp; App projects</div>
+        <h1 class="reveal-up">
+          Building intelligent products —
+          <span class="type-target"><span id="typedText"></span><span class="type-cursor">|</span></span>
+        </h1>
+        <p class="hero-sub reveal-up">
+          I'm <strong>Muhammad Huzaifa</strong> — CTO at <strong>HiTech Technologies</strong> and Data Engineer at <strong>Sloniq</strong>.
+          I design LLM &amp; RAG systems, ship production Flutter apps, and turn messy data into decisions.
+        </p>
+        <div class="hero-cta reveal-up">
+          <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+        <div class="hero-social reveal-up">
+          <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/muhammad-huzaifa-9a3574347/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:huzafanaeem354@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://wa.me/923005522430" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap reveal-scale">
+        <div class="photo-blob"></div>
+        <div class="photo-frame">
+          <img src="images/profile.jpg" alt="Muhammad Huzaifa" class="hero-photo">
+        </div>
+        <div class="float-card float-card-1"><i class="fa-solid fa-brain"></i> AI Engineering</div>
+        <div class="float-card float-card-2"><i class="fa-solid fa-mobile-screen-button"></i> Flutter Apps</div>
+        <div class="float-card float-card-3"><i class="fa-solid fa-database"></i> Data Engineering</div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll down"><i class="fa-solid fa-chevron-down"></i></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <p class="eyebrow reveal-up">About Me</p>
+      <h2 class="reveal-up">The short version of a long build log.</h2>
+
+      <div class="about-grid">
+        <div class="about-bio reveal-up">
+          <p>
+            I'm a software engineer from Wah Cantt, Pakistan, currently in my 5th semester of a
+            BSCS at Air University. I lead engineering as <strong>CTO at HiTech Technologies</strong>
+            and work as a <strong>Data Engineer at Sloniq</strong>, splitting my time between
+            AI systems, backend infrastructure, and mobile app delivery.
+          </p>
+          <p>
+            My core interest is applied AI — LLMs, RAG pipelines, and turning natural language into
+            real database queries. On the product side, I've shipped three Flutter apps to the Play
+            Store, each backed by real production infrastructure, not demos.
+          </p>
+          <p class="objective">
+            <i class="fa-solid fa-bullseye"></i>
+            <strong>Career objective —</strong> building AI-native products that ship, scale, and
+            hold up under real users, while growing teams that can do the same.
+          </p>
+
+          <div class="about-facts">
+            <div class="fact"><i class="fa-solid fa-graduation-cap"></i><div><span>Education</span><strong>BSCS · Air University (5th Semester)</strong></div></div>
+            <div class="fact"><i class="fa-solid fa-location-dot"></i><div><span>Location</span><strong>Wah Cantt, Pakistan</strong></div></div>
+            <div class="fact"><i class="fa-solid fa-briefcase"></i><div><span>Current Roles</span><strong>CTO @ HiTech Technologies · Data Engineer @ Sloniq</strong></div></div>
+            <div class="fact"><i class="fa-solid fa-clock"></i><div><span>Focus</span><strong>AI Engineering · LLM/RAG · Flutter</strong></div></div>
+          </div>
+
+          <a href="mailto:huzafanaeem354@gmail.com?subject=Resume%20Request" class="btn btn-outline">
+            <i class="fa-solid fa-download"></i> Request Resume
+          </a>
+        </div>
+
+        <div class="about-counters reveal-up">
+          <div class="counter-card">
+            <span class="counter" data-target="20">0</span><span class="counter-suffix">+</span>
+            <p>Projects Built</p>
+          </div>
+          <div class="counter-card">
+            <span class="counter" data-target="5">0</span><span class="counter-suffix">+</span>
+            <p>AI Projects</p>
+          </div>
+          <div class="counter-card">
+            <span class="counter" data-target="3">0</span>
+            <p>Published Apps</p>
+          </div>
+          <div class="counter-card">
+            <span class="counter" data-target="2">0</span>
+            <p>Companies</p>
+          </div>
+          <div class="counter-card counter-wide">
+            <span class="counter" data-target="1000">0</span><span class="counter-suffix">+</span>
+            <p>Users Reached</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="section-inner">
+      <p class="eyebrow reveal-up">Skills</p>
+      <h2 class="reveal-up">Tools I reach for, and how deep I go.</h2>
+
+      <div class="skills-grid">
+        <div class="skill-category reveal-up">
+          <h3><i class="fa-solid fa-robot"></i> AI Engineering</h3>
+          <div class="skill-bar" data-level="92"><span>LLM Engineering</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="88"><span>RAG Systems</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="85"><span>LangChain</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="80"><span>Hugging Face</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="83"><span>Machine Learning</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="75"><span>Deep Learning</span><div class="bar"><i></i></div></div>
+        </div>
+
+        <div class="skill-category reveal-up">
+          <h3><i class="fa-solid fa-code"></i> Backend &amp; Data</h3>
+          <div class="skill-bar" data-level="95"><span>Python</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="86"><span>FastAPI</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="90"><span>SQL</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="82"><span>PostgreSQL</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="80"><span>MySQL / SQLite</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="78"><span>Pandas</span><div class="bar"><i></i></div></div>
+        </div>
+
+        <div class="skill-category reveal-up">
+          <h3><i class="fa-solid fa-mobile-screen"></i> App &amp; Infra</h3>
+          <div class="skill-bar" data-level="93"><span>Flutter</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="88"><span>Firebase</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="74"><span>TensorFlow</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="72"><span>PyTorch</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="84"><span>Docker</span><div class="bar"><i></i></div></div>
+          <div class="skill-bar" data-level="89"><span>Git &amp; Linux</span><div class="bar"><i></i></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="section-inner">
+      <p class="eyebrow reveal-up">Experience</p>
+      <h2 class="reveal-up">Where I've been building.</h2>
+
+      <div class="timeline">
+        <div class="timeline-item reveal-up">
+          <div class="timeline-dot"><i class="fa-solid fa-crown"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-head">
+              <h3>Chief Technology Officer</h3>
+              <span class="badge">Current</span>
+            </div>
+            <p class="timeline-org">HiTech Technologies · <a href="https://hitech.pk" target="_blank" rel="noopener">hitech.pk</a></p>
+            <p>Leading engineering across AI systems, web platforms, mobile apps, and internal automation for client and product work.</p>
+            <div class="chip-row">
+              <span class="chip">AI</span><span class="chip">Web Development</span><span class="chip">App Development</span><span class="chip">Automation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-up">
+          <div class="timeline-dot"><i class="fa-solid fa-database"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-head">
+              <h3>Data Engineer</h3>
+              <span class="badge">Current</span>
+            </div>
+            <p class="timeline-org">Sloniq · <a href="https://sloniq.com" target="_blank" rel="noopener">sloniq.com</a></p>
+            <p>Building and maintaining data pipelines and ETL workflows that keep data reliable, clean, and query-ready.</p>
+            <div class="chip-row">
+              <span class="chip">Data Pipelines</span><span class="chip">ETL</span><span class="chip">SQL</span><span class="chip">Python</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section-alt" id="projects">
+    <div class="section-inner">
+      <p class="eyebrow reveal-up">Featured Projects</p>
+      <h2 class="reveal-up">Things I've shipped and broken (on purpose).</h2>
+
+      <div class="project-filters reveal-up" id="projectFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="apps">Mobile Apps</button>
+        <button class="filter-btn" data-filter="ai">AI</button>
+        <button class="filter-btn" data-filter="security">Security</button>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+
+        <article class="project-card reveal-up" data-cat="apps">
+          <div class="project-media"><i class="fa-solid fa-user-tie"></i></div>
+          <div class="project-body">
+            <h3>HirePro</h3>
+            <p>A hiring &amp; recruitment app connecting employers with candidates, live on the Play Store.</p>
+            <div class="chip-row"><span class="chip">Flutter</span><span class="chip">Firebase</span><span class="chip">Node.js</span></div>
+            <ul class="feature-list">
+              <li>Employer &amp; candidate profiles</li>
+              <li>Real-time job matching</li>
+              <li>In-app chat &amp; notifications</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="proj-link"><i class="fa-brands fa-google-play"></i> Play Store</a>
+              <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up" data-cat="apps">
+          <div class="project-media"><i class="fa-solid fa-car"></i></div>
+          <div class="project-body">
+            <h3>ShareWay</h3>
+            <p>A ride-sharing app with live captain-to-customer route matching and grace-period ride logic.</p>
+            <div class="chip-row"><span class="chip">Flutter</span><span class="chip">Node.js</span><span class="chip">OSRM</span></div>
+            <ul class="feature-list">
+              <li>Real-time route matching</li>
+              <li>Google Directions / OSRM integration</li>
+              <li>Live captain tracking</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="proj-link"><i class="fa-brands fa-google-play"></i> Play Store</a>
+              <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up" data-cat="apps">
+          <div class="project-media"><i class="fa-solid fa-heart"></i></div>
+          <div class="project-body">
+            <h3>Perfect SoulMate</h3>
+            <p>A matchmaking app pairing users on compatibility, with a smart profile &amp; preference engine.</p>
+            <div class="chip-row"><span class="chip">Flutter</span><span class="chip">Firebase</span></div>
+            <ul class="feature-list">
+              <li>Compatibility scoring</li>
+              <li>Smart profile discovery</li>
+              <li>Secure in-app messaging</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="proj-link"><i class="fa-brands fa-google-play"></i> Play Store</a>
+              <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up" data-cat="ai">
+          <div class="project-media"><i class="fa-solid fa-terminal"></i></div>
+          <div class="project-body">
+            <h3>AI SQL Agent</h3>
+            <p>Converts plain English questions into SQL queries, runs them, and returns natural-language answers.</p>
+            <div class="chip-row"><span class="chip">LLM</span><span class="chip">Python</span><span class="chip">SQL</span></div>
+            <ul class="feature-list">
+              <li>Natural language → SQL</li>
+              <li>Schema-aware query generation</li>
+              <li>Safe execution layer</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up" data-cat="ai">
+          <div class="project-media"><i class="fa-solid fa-comments"></i></div>
+          <div class="project-body">
+            <h3>PerfectSoul RAG Chatbot</h3>
+            <p>Retrieval-augmented chatbot grounding responses in app-specific knowledge for accurate answers.</p>
+            <div class="chip-row"><span class="chip">RAG</span><span class="chip">LangChain</span><span class="chip">Vector DB</span></div>
+            <ul class="feature-list">
+              <li>Document retrieval + generation</li>
+              <li>Context-aware responses</li>
+              <li>FAISS vector search</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up" data-cat="security">
+          <div class="project-media"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="project-body">
+            <h3>DDoS Detection</h3>
+            <p>Traffic-pattern based detection system flagging anomalous request behavior in real time.</p>
+            <div class="chip-row"><span class="chip">Python</span><span class="chip">ML</span></div>
+            <ul class="feature-list">
+              <li>Real-time traffic analysis</li>
+              <li>Anomaly classification model</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up" data-cat="security">
+          <div class="project-media"><i class="fa-solid fa-lock"></i></div>
+          <div class="project-body">
+            <h3>SQL Injection Detection</h3>
+            <p>Detects and flags malicious SQL injection patterns in incoming query strings before execution.</p>
+            <div class="chip-row"><span class="chip">Python</span><span class="chip">Security</span></div>
+            <ul class="feature-list">
+              <li>Pattern &amp; heuristic detection</li>
+              <li>Request-level filtering</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up" data-cat="ai">
+          <div class="project-media"><i class="fa-solid fa-users"></i></div>
+          <div class="project-body">
+            <h3>Customer Churn Prediction</h3>
+            <p>Predicts which customers are likely to churn using historical behavior and usage data.</p>
+            <div class="chip-row"><span class="chip">ML</span><span class="chip">Pandas</span></div>
+            <ul class="feature-list">
+              <li>Feature engineering pipeline</li>
+              <li>Churn probability scoring</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up" data-cat="ai">
+          <div class="project-media"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+          <div class="project-body">
+            <h3>Salary Prediction</h3>
+            <p>Regression model estimating expected salary from experience, role, and skill inputs.</p>
+            <div class="chip-row"><span class="chip">ML</span><span class="chip">Scikit-learn</span></div>
+            <ul class="feature-list">
+              <li>Regression modeling</li>
+              <li>Feature importance analysis</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up" data-cat="ai">
+          <div class="project-media"><i class="fa-solid fa-envelope-circle-check"></i></div>
+          <div class="project-body">
+            <h3>Spam Detection</h3>
+            <p>NLP classifier separating spam from legitimate messages with high precision.</p>
+            <div class="chip-row"><span class="chip">NLP</span><span class="chip">Python</span></div>
+            <ul class="feature-list">
+              <li>Text preprocessing pipeline</li>
+              <li>Classification model</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up" data-cat="ai">
+          <div class="project-media"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <div class="project-body">
+            <h3>Recommendation System</h3>
+            <p>Content and behavior based recommendation engine for personalized suggestions.</p>
+            <div class="chip-row"><span class="chip">ML</span><span class="chip">Python</span></div>
+            <ul class="feature-list">
+              <li>Collaborative filtering</li>
+              <li>Content-based scoring</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- AI PROJECTS / STACK -->
+  <section class="section" id="ai">
+    <div class="section-inner">
+      <p class="eyebrow reveal-up">AI Engineering</p>
+      <h2 class="reveal-up">Where language meets infrastructure.</h2>
+
+      <div class="ai-showcase">
+        <div class="ai-image reveal-up">
+          <img src="images/ai-illustration.jpg" alt="AI systems illustration">
+        </div>
+        <div class="ai-content reveal-up">
+          <p>
+            My AI work centers on making large language models useful against real, structured
+            data — grounding answers in facts instead of letting them guess. That means retrieval
+            pipelines, vector search, and query generation that's actually safe to run in production.
+          </p>
+          <div class="tag-cloud">
+            <span class="tag">LLM</span><span class="tag">RAG</span><span class="tag">LangChain</span>
+            <span class="tag">Transformers</span><span class="tag">Hugging Face</span>
+            <span class="tag">Prompt Engineering</span><span class="tag">Fine-Tuning</span>
+            <span class="tag">Vector Databases</span><span class="tag">FAISS</span>
+            <span class="tag">Groq</span><span class="tag">OpenAI</span><span class="tag">Ollama</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOBILE APPS -->
+  <section class="section section-alt" id="apps">
+    <div class="section-inner">
+      <p class="eyebrow reveal-up">Mobile Apps</p>
+      <h2 class="reveal-up">Live on the Play Store.</h2>
+
+      <div class="apps-showcase reveal-up">
+        <img src="images/app-dev-illustration.jpg" alt="App development illustration" class="apps-illustration">
+      </div>
+
+      <div class="app-cards">
+        <div class="app-card reveal-up">
+          <div class="app-card-icon"><i class="fa-solid fa-user-tie"></i></div>
+          <h3>HirePro</h3>
+          <p>Hiring &amp; recruitment, built end-to-end.</p>
+          <div class="chip-row"><span class="chip">Flutter</span><span class="chip">Firebase</span></div>
+          <a href="#" class="proj-link"><i class="fa-brands fa-google-play"></i> Get it on Play Store</a>
+        </div>
+        <div class="app-card reveal-up">
+          <div class="app-card-icon"><i class="fa-solid fa-car"></i></div>
+          <h3>ShareWay</h3>
+          <p>Ride-sharing with real-time route matching.</p>
+          <div class="chip-row"><span class="chip">Flutter</span><span class="chip">Node.js</span></div>
+          <a href="#" class="proj-link"><i class="fa-brands fa-google-play"></i> Get it on Play Store</a>
+        </div>
+        <div class="app-card reveal-up">
+          <div class="app-card-icon"><i class="fa-solid fa-heart"></i></div>
+          <h3>Perfect SoulMate</h3>
+          <p>Matchmaking powered by a compatibility engine.</p>
+          <div class="chip-row"><span class="chip">Flutter</span><span class="chip">Firebase</span></div>
+          <a href="#" class="proj-link"><i class="fa-brands fa-google-play"></i> Get it on Play Store</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section class="section" id="certificates">
+    <div class="section-inner">
+      <p class="eyebrow reveal-up">Certificates</p>
+      <h2 class="reveal-up">Learning, formalized.</h2>
+      <div class="cert-timeline">
+        <div class="cert-item reveal-up"><i class="fa-solid fa-robot"></i><div><h4>AI &amp; Machine Learning</h4><p>Applied AI, LLMs &amp; model fundamentals</p></div></div>
+        <div class="cert-item reveal-up"><i class="fa-solid fa-mobile-screen"></i><div><h4>Flutter Development</h4><p>Cross-platform mobile app engineering</p></div></div>
+        <div class="cert-item reveal-up"><i class="fa-solid fa-python"></i><div><h4>Python for Data &amp; AI</h4><p>Core language for ML and automation</p></div></div>
+        <div class="cert-item reveal-up"><i class="fa-solid fa-database"></i><div><h4>Data Engineering</h4><p>Pipelines, ETL, and SQL at scale</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI JOURNEY -->
+  <section class="section section-alt" id="journey">
+    <div class="section-inner">
+      <p class="eyebrow reveal-up">My AI Journey</p>
+      <h2 class="reveal-up">From first script to shipped systems.</h2>
+      <div class="journey-track">
+        <div class="journey-step reveal-up"><span>01</span><h4>Python Foundations</h4><p>Started with core Python, data structures, and scripting.</p></div>
+        <div class="journey-step reveal-up"><span>02</span><h4>Machine Learning</h4><p>Moved into classic ML — regression, classification, evaluation.</p></div>
+        <div class="journey-step reveal-up"><span>03</span><h4>Deep Learning</h4><p>Explored neural networks with TensorFlow and PyTorch.</p></div>
+        <div class="journey-step reveal-up"><span>04</span><h4>LLMs &amp; RAG</h4><p>Built retrieval-augmented systems grounded in real data.</p></div>
+        <div class="journey-step reveal-up"><span>05</span><h4>Production AI</h4><p>Shipping AI features inside real products at HiTech &amp; Sloniq.</p></div>
+      </div>
+
+      <div class="learning-now reveal-up">
+        <h3><i class="fa-solid fa-book-open"></i> Currently Learning</h3>
+        <div class="chip-row">
+          <span class="chip">Agentic AI Workflows</span>
+          <span class="chip">Advanced Fine-Tuning</span>
+          <span class="chip">Scalable Vector Search</span>
+          <span class="chip">Cloud AI Deployment</span>
+        </div>
+      </div>
+
+      <div class="oss reveal-up">
+        <h3><i class="fa-brands fa-git-alt"></i> Open Source &amp; Contributions</h3>
+        <p>Sharing utilities and experiments from AI and Flutter projects on GitHub — active repos and issue discussions ongoing.</p>
+        <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Visit GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section" id="testimonials">
+    <div class="section-inner">
+      <p class="eyebrow reveal-up">Testimonials</p>
+      <h2 class="reveal-up">What people say (so far).</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card reveal-up">
+          <p>"Huzaifa translated a vague AI idea into a working RAG system faster than we expected."</p>
+          <div class="testimonial-author"><div class="avatar">SA</div><div><strong>Client, HiTech Technologies</strong><span>Product Partner</span></div></div>
+        </div>
+        <div class="testimonial-card reveal-up">
+          <p>"Solid grasp of both the app and the backend — rare to find both in one engineer."</p>
+          <div class="testimonial-author"><div class="avatar">MK</div><div><strong>Collaborator</strong><span>Mobile Project</span></div></div>
+        </div>
+        <div class="testimonial-card reveal-up">
+          <p>"Clean data pipelines, clear communication, on-time delivery."</p>
+          <div class="testimonial-author"><div class="avatar">DR</div><div><strong>Team Lead, Sloniq</strong><span>Data Engineering</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="section-inner">
+      <p class="eyebrow reveal-up">FAQ</p>
+      <h2 class="reveal-up">Quick answers.</h2>
+      <div class="faq-list">
+        <div class="faq-item reveal-up">
+          <button class="faq-q">What kind of projects do you take on? <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-a"><p>AI/LLM systems, RAG pipelines, Flutter mobile apps, and backend/data engineering work.</p></div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-q">Do you work with startups and small teams? <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-a"><p>Yes — through HiTech Technologies and directly, from MVP builds to production systems.</p></div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-q">What's your typical stack? <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-a"><p>Python/FastAPI backends, Flutter/Firebase apps, SQL databases, and LangChain/Hugging Face for AI.</p></div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-q">How can I reach you? <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-a"><p>Email, WhatsApp, or LinkedIn — all linked in the contact section below.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG PLACEHOLDER -->
+  <section class="section" id="blog">
+    <div class="section-inner">
+      <p class="eyebrow reveal-up">Blog</p>
+      <h2 class="reveal-up">Notes on AI &amp; engineering.</h2>
+      <div class="blog-grid">
+        <div class="blog-card reveal-up"><span class="blog-tag">Coming Soon</span><h4>Building Production RAG Systems</h4><p>Lessons from grounding LLMs in real data.</p></div>
+        <div class="blog-card reveal-up"><span class="blog-tag">Coming Soon</span><h4>Flutter + Firebase at Scale</h4><p>Architecture notes from shipping three apps.</p></div>
+        <div class="blog-card reveal-up"><span class="blog-tag">Coming Soon</span><h4>SQL Injection Detection with ML</h4><p>A practical look at pattern-based defense.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact">
+    <div class="section-inner">
+      <p class="eyebrow reveal-up">Contact</p>
+      <h2 class="reveal-up">Let's build something.</h2>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-up">
+          <a href="mailto:huzafanaeem354@gmail.com" class="contact-row">
+            <i class="fa-solid fa-envelope"></i>
+            <div><span>Email</span><strong>huzafanaeem354@gmail.com</strong></div>
+          </a>
+          <a href="https://wa.me/923005522430" target="_blank" rel="noopener" class="contact-row">
+            <i class="fa-brands fa-whatsapp"></i>
+            <div><span>WhatsApp</span><strong>+92 300 5522430</strong></div>
+          </a>
+          <a href="https://www.linkedin.com/in/muhammad-huzaifa-9a3574347/" target="_blank" rel="noopener" class="contact-row">
+            <i class="fa-brands fa-linkedin-in"></i>
+            <div><span>LinkedIn</span><strong>muhammad-huzaifa</strong></div>
+          </a>
+          <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener" class="contact-row">
+            <i class="fa-brands fa-github"></i>
+            <div><span>GitHub</span><strong>Huzaifa12-jutt</strong></div>
+          </a>
+          <div class="contact-row contact-row-static">
+            <i class="fa-solid fa-location-dot"></i>
+            <div><span>Location</span><strong>Wah Cantt, Pakistan</strong></div>
+          </div>
+          <a href="mailto:huzafanaeem354@gmail.com?subject=Meeting%20Request" class="btn btn-primary btn-sm book-btn">
+            <i class="fa-solid fa-calendar-check"></i> Book a Meeting
+          </a>
+        </div>
+
+        <form class="contact-form reveal-up" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp-field"><label>Don't fill this out: <input name="bot-field"></label></p>
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+          </div>
+          <input type="text" name="subject" placeholder="Subject" required>
+          <textarea rows="5" name="message" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <div class="footer-brand">
+      <a href="#home" class="brand">Huzaifa<span class="dot">.</span>dev</a>
+      <p>CTO, HiTech Technologies · Data Engineer, Sloniq — AI Engineering &amp; Flutter App Development.</p>
+    </div>
+    <div class="footer-links">
+      <div>
+        <h5>Navigate</h5>
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h5>Companies</h5>
+        <a href="https://hitech.pk" target="_blank" rel="noopener">HiTech Technologies</a>
+        <a href="https://sloniq.com" target="_blank" rel="noopener">Sloniq</a>
+      </div>
+      <div>
+        <h5>Connect</h5>
+        <a href="https://github.com/Huzaifa12-jutt" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/muhammad-huzaifa-9a3574347/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:huzafanaeem354@gmail.com">Email</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Muhammad Huzaifa. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/script.js"></script>
+</body>
+</html>

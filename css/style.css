@@ -211,9 +211,13 @@ h1,h2,h3,h4,h5{font-family:var(--font-display);line-height:1.15;letter-spacing:-
   padding-top:20px;padding-bottom:60px;
 }
 .hero-text h1{font-size:clamp(32px,4.6vw,54px);font-weight:800;margin:18px 0 22px;}
-.type-target{display:block;background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent;min-height:1.2em;}
-.type-cursor{color:var(--primary);animation:blink 1s step-end infinite;}
-@keyframes blink{50%{opacity:0;}}
+.type-target{
+  display:block;background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent;
+  min-height:1.2em;
+  height:1.3em;
+  overflow:hidden;
+}
+.type-cursor{display:none;}
 .hero-sub{font-size:17px;color:var(--text-muted);max-width:520px;margin-bottom:32px;}
 .hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:34px;}
 .hero-social{display:flex;gap:14px;}
